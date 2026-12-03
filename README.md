@@ -1,17 +1,22 @@
-# api_class
+# Prayer Time App
 
-A new Flutter project.
+A Flutter app that shows today's prayer times for Karachi, fetched live from an API.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Shows Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha times
+- Gets the times from the prayertime.info API
+- Shows a loading spinner while the times load
 
-A few resources to get you started if this is your first Flutter project:
+## Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- http package
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run the Project
+
+    git clone https://github.com/ubaid-baig/Prayer_Time_api.git
+    cd Prayer_Time_api
+    flutter pub get
+    flutter run
